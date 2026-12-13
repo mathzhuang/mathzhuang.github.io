@@ -29,6 +29,7 @@ I'm **Ziyi Zhuang**, a third-year undergraduate student majoring in **Software E
 # 🔥 News
 
 <!-- TODO: Add your latest news, one line per item, newest first, in this format: -->
+- *2026.12*: 🎖️**National First Prize** - Global Campus Artificial Intelligence Algorithm Elite Competition
 - *2026.09*: 🎉 **National Scholarship** — 2025-2026 Academic Year
 - *2026.06*: 🎖️**National First Prize** -9th National Undergraduate Innovation Experience Competition
 - *2026.04*: 🎖️ **Cyrus Tang Scholarship** - 2025-2026 Academic Year
@@ -71,6 +72,7 @@ I'm **Ziyi Zhuang**, a third-year undergraduate student majoring in **Software E
 - *2025.12*: 🎖️ **Outstanding Student Leader**
 - *2025.12*: 🎖️ **Second-Class Scholarship**
 - *2025.12*: 🎖️ **Outstanding Individual in Social Practice**
+- *2026.12*: 🎖️**National First Prize** - 8th Global Campus Artificial Intelligence Algorithm Elite Competition
 - *2026.06*: 🎖️ **National First Prize** -9th National Undergraduate Innovation Experience Competition
 - *2025.08*: 🎖️ **National Fiirst Prize** -2025 National College Students’ Robotics and Algorithms Competition — Individual Competition
 - *2026.05*: 🥈 **Honorable Mention(H Award)** -2026 Mathematical Contest in Modeling (MCM)
@@ -91,7 +93,8 @@ I'm **Ziyi Zhuang**, a third-year undergraduate student majoring in **Software E
 <!-- TODO: List your research experiences, newest first: -->
 - *2025.03 - 2026.04*, **an Detection Device for Wild Turtle Dove Nest Based on AI**, [Shichao Chen](https://life.tongji.edu.cn/03/54/c12620a131924/page.htm), Tongji University, China.
 - *2026.03 - present*, **Hallucination Detection in Image Super-Resolution Model**, [Zhangkai Ni](https://eezkni.github.io/), Tongji University, China.
-- *2026.07 - present*, **Conditional Nonlinear Optimal Perturbation Method Reveals Optimal Precursors of El Niño in a Data-Driven Climate Model**, [Bo Qin](https://cs.tongji.edu.cn/info/1067/3596.htm), Tongji University, China.
+- *2026.05 - 2026.07*, **Conditional Nonlinear Optimal Perturbation Method Reveals Optimal Precursors of El Niño in a Data-Driven Climate Model**, [Bo Qin](https://cs.tongji.edu.cn/info/1067/3596.htm), Tongji University, China.
+- *2026.11 - present*, **Targeted Modeling: Discovering Missing Dynamical Degrees of Freedom from Forecast Errors**,  [Bo Qin](https://cs.tongji.edu.cn/info/1067/3596.htm), Tongji University, China.
 
 
 
