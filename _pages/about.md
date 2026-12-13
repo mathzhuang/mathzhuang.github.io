@@ -13,9 +13,9 @@ redirect_from:
 
 ## 👋 Hi, welcome to my homepage!
 
-I'm **Ziyi Zhuang**, a third-year undergraduate student majoring in **Software Engineering** at **Guohao College**, **Tongji University**. 
+I'm **Ziyi Zhuang**, a third-year undergraduate student majoring in **Software Engineering** at **Guohao College**, **Tongji University**. My research interests lie in **generative AI**, **diffusion models**, **computer vision** and **AI4S**.
 
-My research interests lie in **generative AI**, **diffusion models**, **computer vision** and **AI4S**.During my time at Tongji, I have participated in several research projects. I fortunately worked on a project led by Associate [Professor NI](https://eezkni.github.io/) at Tongji University, focused on the Hallucination Detection in Diffusion based Image Super-Resolution Model. Additionally, I was a member of Assistant Professor [Qin’s](https://cs.tongji.edu.cn/info/1067/3596.htm) research group, where I investigated the problem of discovering missing dynamical degrees of freedom from forecast errors.
+During my time at Tongji, I have participated in several research projects. I fortunately worked on a project led by Associate [Professor NI](https://eezkni.github.io/) at Tongji University, focused on the Hallucination Detection in Diffusion based Image Super-Resolution Model. Additionally, I was a member of Assistant Professor [Qin’s](https://cs.tongji.edu.cn/info/1067/3596.htm) research group, where I investigated the problem of discovering missing dynamical degrees of freedom from forecast errors.
 <!-- TODO: Add 1–2 paragraphs about the research projects / labs you have worked with,
      following this style:
      "During my time at Tongji, I have participated in several research projects..." -->
